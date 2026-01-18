@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Timetable - Grade 10, Section A</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .container {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            padding: 30px;
+            max-width: 1200px;
+            width: 100%;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #366092;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 16px;
+            color: #666;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        
+        th {
+            background: linear-gradient(135deg, #366092 0%, #2d4d7b 100%);
+            color: white;
+            padding: 18px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 14px;
+            border: 1px solid #2d4d7b;
+        }
+        
+        td {
+            border: 1px solid #ddd;
+            padding: 15px;
+            text-align: center;
+            height: 80px;
+            vertical-align: middle;
+            font-size: 13px;
+            line-height: 1.4;
+        }
+        
+        tr:nth-child(2) td {
+            background: #B4C7E7;
+            font-weight: 600;
+            color: #2d4d7b;
+        }
+        
+        tr:nth-child(n+3) td {
+            background: #E2EFDA;
+        }
+        
+        tr:nth-child(n+3) td:first-child {
+            background: #B4C7E7;
+            font-weight: 600;
+            color: #2d4d7b;
+        }
+        
+        tbody tr:hover td:not(:first-child) {
+            background: #d4f0d4;
+            transition: background 0.3s ease;
+        }
+        
+        .subject {
+            font-weight: 600;
+            color: #1a3a52;
+        }
+        
+        .staff {
+            font-size: 12px;
+            color: #555;
+            margin-top: 4px;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 12px;
+        }
+        
+        .legend {
+            margin-top: 20px;
+            padding: 15px;
+            background: #f9f9f9;
+            border-left: 4px solid #667eea;
+            border-radius: 4px;
+        }
+        
+        .legend p {
+            margin: 8px 0;
+            font-size: 13px;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="title">📚 Weekly Timetable</div>
+            <div class="subtitle">Grade 10, Section A</div>
+        </div>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Period 1</th>
+                    <th>Period 2</th>
+                    <th>Period 3</th>
+                    <th>Period 4</th>
+                    <th>Period 5</th>
+                    <th>Period 6</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Monday</strong></td>
+                    <td><span class="subject">English</span><div class="staff">(Mr. John)</div></td>
+                    <td><span class="subject">Mathematics</span><div class="staff">(Ms. Sarah)</div></td>
+                    <td><span class="subject">Science</span><div class="staff">(Dr. Kumar)</div></td>
+                    <td><span class="subject">Social Studies</span><div class="staff">(Mrs. Emma)</div></td>
+                    <td><span class="subject">Physical Education</span><div class="staff">(Mr. Raj)</div></td>
+                    <td><span class="subject">Computer Science</span><div class="staff">(Ms. Priya)</div></td>
+                </tr>
+                <tr>
+                    <td><strong>Tuesday</strong></td>
+                    <td><span class="subject">Mathematics</span><div class="staff">(Ms. Sarah)</div></td>
+                    <td><span class="subject">Science</span><div class="staff">(Dr. Kumar)</div></td>
+                    <td><span class="subject">English</span><div class="staff">(Mr. John)</div></td>
+                    <td><span class="subject">Computer Science</span><div class="staff">(Ms. Priya)</div></td>
+                    <td><span class="subject">Social Studies</span><div class="staff">(Mrs. Emma)</div></td>
+                    <td><span class="subject">Physical Education</span><div class="staff">(Mr. Raj)</div></td>
+                </tr>
+                <tr>
+                    <td><strong>Wednesday</strong></td>
+                    <td><span class="subject">Science</span><div class="staff">(Dr. Kumar)</div></td>
+                    <td><span class="subject">English</span><div class="staff">(Mr. John)</div></td>
+                    <td><span class="subject">Mathematics</span><div class="staff">(Ms. Sarah)</div></td>
+                    <td><span class="subject">Physical Education</span><div class="staff">(Mr. Raj)</div></td>
+                    <td><span class="subject">Computer Science</span><div class="staff">(Ms. Priya)</div></td>
+                    <td><span class="subject">Social Studies</span><div class="staff">(Mrs. Emma)</div></td>
+                </tr>
+                <tr>
+                    <td><strong>Thursday</strong></td>
+                    <td><span class="subject">Computer Science</span><div class="staff">(Ms. Priya)</div></td>
+                    <td><span class="subject">Social Studies</span><div class="staff">(Mrs. Emma)</div></td>
+                    <td><span class="subject">Physical Education</span><div class="staff">(Mr. Raj)</div></td>
+                    <td><span class="subject">English</span><div class="staff">(Mr. John)</div></td>
+                    <td><span class="subject">Science</span><div class="staff">(Dr. Kumar)</div></td>
+                    <td><span class="subject">Mathematics</span><div class="staff">(Ms. Sarah)</div></td>
+                </tr>
+                <tr>
+                    <td><strong>Friday</strong></td>
+                    <td><span class="subject">Social Studies</span><div class="staff">(Mrs. Emma)</div></td>
+                    <td><span class="subject">Physical Education</span><div class="staff">(Mr. Raj)</div></td>
+                    <td><span class="subject">Computer Science</span><div class="staff">(Ms. Priya)</div></td>
+                    <td><span class="subject">Mathematics</span><div class="staff">(Ms. Sarah)</div></td>
+                    <td><span class="subject">English</span><div class="staff">(Mr. John)</div></td>
+                    <td><span class="subject">Science</span><div class="staff">(Dr. Kumar)</div></td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="legend">
+            <p><strong>📌 Legend:</strong></p>
+            <p>✓ Each cell shows the Subject and Staff Name (in parentheses)</p>
+            <p>✓ 6 periods per day, Monday through Friday</p>
+            <p>✓ Subjects are distributed evenly across the week</p>
+            <p>✓ Generated by Timetable Generator System</p>
+        </div>
+        
+        <div class="footer">
+            <p>Generated on January 18, 2026 | Timetable Generator v1.0</p>
+        </div>
+    </div>
+</body>
+</html>
